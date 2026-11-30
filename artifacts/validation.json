@@ -1,12 +1,15 @@
 {
-  "timestamp": "2026-11-30T13:48:50Z",
+  "timestamp": "2026-11-30T14:06:43Z",
   "ok": true,
   "errors": [],
   "rules": {
-    "rules": 30,
+    "rules": 44,
+    "domains": 12,
     "profiles": {
-      "web": 30,
-      "cli": 27
+      "web": 41,
+      "ai-app": 43,
+      "cli": 32,
+      "lib": 29
     }
   },
   "skills": [

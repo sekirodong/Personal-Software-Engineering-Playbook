@@ -434,6 +434,76 @@ class Gate:
                     msg = "review.json 不是合法 JSON"
             self.add("review.artifact", "pass" if ok else "fail", True, msg, findings, duration=time.time() - start)
 
+    def check_mypy(self):
+        start = time.time()
+        if not self.enabled_rule("QUA-004"):
+            return
+        pyproject = self.project / "pyproject.toml"
+        mypy_enabled = (self.project / "mypy.ini").exists() or (self.project / ".mypy.ini").exists()
+        if not mypy_enabled and pyproject.exists():
+            try:
+                mypy_enabled = "[tool.mypy]" in pyproject.read_text(encoding="utf-8", errors="replace")
+            except OSError:
+                mypy_enabled = False
+        if not mypy_enabled:
+            self.add("types.mypy", "skip", False, "项目未配置 mypy，跳过类型检查", duration=time.time() - start)
+            return
+        tool = find_tool("mypy", self.project)
+        cmd = [tool, "."] if tool else [sys.executable, "-m", "mypy", "."]
+        p = run(cmd, self.project, timeout=300)
+        combined = ((p.stdout or "") + "\n" + (p.stderr or "")).strip()
+        if "No module named mypy" in combined or (not tool and p.returncode != 0 and "mypy" in combined and "error:" not in combined):
+            self.add("types.mypy", "degraded", True, "项目已启用 mypy 但未安装可执行工具", [], combined[:400], time.time() - start)
+            self.degraded.append("mypy missing")
+            return
+        findings = []
+        if p.returncode != 0:
+            for line in (p.stdout or "").splitlines():
+                if "error:" in line:
+                    findings.append({"rule": "QUA-004", "message": line.strip()[:300]})
+        self.add(
+            "types.mypy",
+            "pass" if p.returncode == 0 else "fail",
+            True,
+            "mypy 类型检查通过" if p.returncode == 0 else f"mypy 发现 {len(findings) or 1} 处类型问题",
+            findings,
+            combined[:500],
+            time.time() - start,
+        )
+
+    def check_evidence_bundle(self, high_risk: list[str], require_review: bool):
+        start = time.time()
+        if not self.enabled_rule("REV-003", "AIA-004"):
+            return
+        arts = self.project / "artifacts"
+        missing: list[str] = []
+        if require_review:
+            if not (arts / "review.json").exists():
+                missing.append("artifacts/review.json")
+            if high_risk:
+                if not (arts / "approval.json").exists():
+                    missing.append("artifacts/approval.json")
+                audit_log = arts / "approval-audit.jsonl"
+                if not audit_log.exists() or not audit_log.read_text(encoding="utf-8", errors="replace").strip():
+                    missing.append("artifacts/approval-audit.jsonl")
+        if missing:
+            self.add(
+                "gate.artifacts",
+                "fail",
+                True,
+                f"缺少必需的审计与门禁证据产物: {', '.join(missing)}",
+                [{"rule": "REV-003", "message": f"缺失: {m}"} for m in missing],
+                duration=time.time() - start,
+            )
+        else:
+            self.add(
+                "gate.artifacts",
+                "pass",
+                False,
+                "门禁与审计证据链齐全（gate 报告即将落盘）",
+                duration=time.time() - start,
+            )
+
     def check_self_test(self):
         start = time.time()
         errors = []
@@ -490,6 +560,7 @@ def main() -> int:
         gate.check_gitleaks(staged)
         gate.check_policy()
         gate.check_ruff()
+        gate.check_mypy()
         gate.check_pytest()
         gate.check_deps(strict=args.strict)
         gate.check_scope(files)
@@ -500,6 +571,7 @@ def main() -> int:
             approval_mode=approval_mode,
             commit_ref=commit_ref or "HEAD",
         )
+        gate.check_evidence_bundle(high_risk, require_review=args.require_review or args.strict)
 
     blocking_failures = [r for r in gate.records if r["blocking"]]
     verdict = "fail" if blocking_failures else "pass"

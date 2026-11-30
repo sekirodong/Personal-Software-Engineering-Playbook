@@ -180,12 +180,43 @@ def password_hash(root: Path) -> list[Finding]:
     return out
 
 
+def unsafe_deserialize(root: Path) -> list[Finding]:
+    out = []
+    pickle_pat = re.compile(r"\b(?:pickle|cPickle|dill)\.(?:loads|load)\s*\(|\bmarshal\.loads\s*\(")
+    yaml_load_pat = re.compile(r"\byaml\.load\s*\(")
+    safe_loader_pat = re.compile(r"(?:SafeLoader|CSafeLoader|BaseLoader)")
+    for p in iter_code_files(root):
+        for i, line in enumerate(p.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+            if pickle_pat.search(line):
+                out.append(
+                    Finding(
+                        "SEC-016",
+                        p.relative_to(root).as_posix(),
+                        i,
+                        "不安全的二进制反序列化（pickle/marshal），请改用 JSON 或受控 Schema",
+                        line.strip()[:200],
+                    )
+                )
+            elif yaml_load_pat.search(line) and not safe_loader_pat.search(line):
+                out.append(
+                    Finding(
+                        "SEC-016",
+                        p.relative_to(root).as_posix(),
+                        i,
+                        "yaml.load 未显式指定 SafeLoader，请改用 yaml.safe_load",
+                        line.strip()[:200],
+                    )
+                )
+    return out
+
+
 def run_policy_checks(root: Path) -> list[Finding]:
     findings: list[Finding] = []
     for fn in (
         secret_assignments,
         sql_concat,
         unsafe_exec,
+        unsafe_deserialize,
         xss_sinks,
         log_sensitive,
         debug_errors,

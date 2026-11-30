@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T13:48:49Z",
+  "timestamp": "2026-11-30T14:06:42Z",
   "ok": true,
   "errors": [],
   "official_totals": {
@@ -61,11 +61,11 @@
     },
     {
       "file": "rules/rules.yaml",
-      "nist_tasks": 16,
-      "asvs_reqs": 21,
+      "nist_tasks": 23,
+      "asvs_reqs": 36,
       "asvs_sections": 0,
-      "samm_streams": 8,
-      "google_docs": 3
+      "samm_streams": 15,
+      "google_docs": 5
     },
     {
       "file": "playbook/00-INDEX.md",

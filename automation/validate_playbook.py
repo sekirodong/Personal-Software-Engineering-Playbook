@@ -31,19 +31,47 @@ REQUIRED_SECTIONS = [
 ]
 RULE_FIELDS = [
     "id",
+    "domain",
     "title",
+    "plain_explanation",
     "level",
     "statement",
     "rationale",
     "risk",
     "source",
     "scope",
+    "applies_to",
     "priority",
     "enforcement",
+    "execution_layer",
     "check",
+    "manual_check",
     "acceptance",
     "on_fail",
 ]
+REQUIRED_PROFILES = ("web", "ai-app", "cli", "lib")
+IMPLEMENTED_GATE_CHECKS = {
+    "secrets.gitleaks",
+    "policy.secret_patterns",
+    "policy.password_hash",
+    "policy.cookie_flags",
+    "policy.tls_verify",
+    "policy.sql_concat",
+    "policy.xss_sinks",
+    "policy.unsafe_exec",
+    "policy.unsafe_deserialize",
+    "policy.log_sensitive",
+    "policy.debug_errors",
+    "deps.osv",
+    "lint.ruff",
+    "tests.pytest",
+    "types.mypy",
+    "diff.scope",
+    "review.artifact",
+    "plan.artifact",
+    "approval.artifact",
+    "gate.artifacts",
+}
 SKILLS = [
     "feature-planning",
     "architecture-review",
@@ -79,14 +107,28 @@ def validate_rules(errors: list[str]) -> dict:
             errors.append(f"rules.yaml: {r.get('id')} invalid level")
         if r.get("enforcement") not in {"gate", "review", "human"}:
             errors.append(f"rules.yaml: {r.get('id')} invalid enforcement")
+        if r.get("enforcement") == "gate" and r.get("check") not in IMPLEMENTED_GATE_CHECKS:
+            errors.append(f"rules.yaml: {r.get('id')} declares unimplemented gate check {r.get('check')!r}")
+        mc = r.get("manual_check")
+        if not isinstance(mc, dict) or not all(mc.get(k) for k in ("who", "when", "what", "record")):
+            errors.append(f"rules.yaml: {r.get('id')} manual_check incomplete (requires who/when/what/record)")
         for s in r.get("source") or []:
             if not s.get("standard") or not s.get("version") or not s.get("ref"):
                 errors.append(f"rules.yaml: {r.get('id')} source incomplete")
-    for profile, members in data.get("profiles", {}).items():
+    profiles = data.get("profiles", {})
+    for req_p in REQUIRED_PROFILES:
+        if req_p not in profiles or not profiles[req_p]:
+            errors.append(f"rules.yaml: missing required profile {req_p}")
+    for profile, members in profiles.items():
         for m in members:
             if m not in ids:
                 errors.append(f"rules.yaml: profile {profile} references unknown {m}")
-    return {"rules": len(ids), "profiles": {k: len(v) for k, v in data.get("profiles", {}).items()}}
+    domains = sorted({r.get("domain") for r in data["rules"] if r.get("domain")})
+    return {
+        "rules": len(ids),
+        "domains": len(domains),
+        "profiles": {k: len(v) for k, v in profiles.items()},
+    }
 
 
 def validate_skills(errors: list[str]) -> list[dict]:

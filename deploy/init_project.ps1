@@ -1,7 +1,7 @@
 param(
     [Parameter(Mandatory = $true)][string]$Target,
     [string]$Name = "",
-    [ValidateSet("web", "cli")][string]$Profile = "web",
+    [ValidateSet("web", "ai-app", "cli", "lib")][string]$Profile = "web",
     [switch]$Force,
     [switch]$NoGit
 )

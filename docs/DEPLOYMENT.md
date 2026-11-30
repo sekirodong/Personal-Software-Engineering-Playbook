@@ -61,7 +61,7 @@ Copy-Item agent-rules\AGENTS.global.md "$env:USERPROFILE\.dsh\AGENTS.md"
 |---|---|
 | `-Target` | 目标目录（不存在会创建） |
 | `-Name` | 项目名，用于 AGENTS.md |
-| `-Profile` | `web` 或 `cli`（决定规则子集） |
+| `-Profile` | `web` / `ai-app` / `cli` / `lib`（决定规则子集与 AGENTS.md 模板） |
 | `-Force` | 刷新部署文件（不覆盖已有应用代码） |
 | `-NoGit` | 不执行 `git init` / hooks 配置 |
 

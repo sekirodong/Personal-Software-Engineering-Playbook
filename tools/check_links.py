@@ -12,7 +12,7 @@ def collect_docs() -> list[Path]:
     docs: list[Path] = []
     for p in sorted(PROJ.glob("*.md")):
         docs.append(p)
-    for folder in ("analysis", "crosswalk", "playbook", "docs", "sources", "deployment", "dsh-approval-guard"):
+    for folder in ("analysis", "audit", "crosswalk", "playbook", "docs", "sources", "deployment", "dsh-approval-guard"):
         d = PROJ / folder
         if d.exists():
             docs.extend(sorted(d.glob("*.md")))

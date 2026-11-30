@@ -6,7 +6,7 @@
 
 本仓库把 NIST SSDF、OWASP ASVS、OWASP SAMM、Google Engineering Practices 转化为可执行规则、AI 编程规则与自动化质量门禁。
 
-## 当前状态
+## 当前状态（V1.0 全阶段已完成）
 
 | 阶段 | 内容 | 状态 |
 |---|---|---|
@@ -14,12 +14,12 @@
 | 第二阶段 | 四份资料独立研究 | ✅ 已完成（2026-11-30，`analysis/01..04*.md`，零伪造条款） |
 | 第三阶段 | 标准交叉对照矩阵 | ✅ 已完成（2026-11-30，`crosswalk/standards-crosswalk.md`） |
 | 第四阶段 | 个人软件工程规范正文 | ✅ 已完成（2026-11-30，`playbook/00-INDEX.md` + 6 章覆盖全部 12 领域） |
-| 第五阶段 | 规范落地字段与规则库 | 🟡 种子规则（30 条）已建立，完整库 v2 与 4 类项目模板待补（M3） |
-| 第六阶段 | 自动化质量门禁与执行前审批 | ✅ 门禁 + P0 加密人工审批与执行前拦截已完成（待补 `gate.artifacts`/`mypy`） |
-| 第七阶段 | AI 编程工作流与 Agent 规则 | ✅ 8 个技能 + 通用全局/项目规则 + DSH/Hook 拦截已落地 |
-| 独立审核 | 对照原始资料复核 | 🟡 条款自动反查与全仓库链接校验已上线，完整终审待 M4 收口 |
+| 第五阶段 | 规范落地字段与完整规则库 v2 | ✅ 已完成（2026-11-30，44 条规则 / 12 领域 / `web`·`ai-app`·`cli`·`lib` 4 套模板） |
+| 第六阶段 | 自动化质量门禁与执行前审批 | ✅ 已完成（门禁全检查真实实现 + P0 OpenSSH Ed25519 审批与执行前拦截） |
+| 第七阶段 | AI 编程工作流与通用 Agent 规则 | ✅ 已完成（8 个技能 + 任意 Agent 通用规则 + DSH 插件 + `PreToolUse` Hook） |
+| 独立审核 | 对照原始资料复核与全量测试 | ✅ 已完成（2026-11-30，见 [独立复核报告](audit/independent-verification-report.md)） |
 
-> M1（第二 + 第三阶段）与 M2（第四阶段 `playbook/` 12 领域正文）均已完成并通过自动化条款反查与链接校验；接下来按 M3（完整规则库 v2 + 4 类项目模板 + 门禁补强）→ M4（独立终审）完成 V1.0 收口。
+> V1.0 全流程闭环已完成并通过条款反查（0 errors）、全仓库链接校验（0 断链）、44 条规则校验与 39 项自动化测试；已知技术边界详见 [docs/KNOWN-LIMITATIONS.md](docs/KNOWN-LIMITATIONS.md)。
 
 ## Agent 工程设施
 
@@ -29,7 +29,8 @@
 | [USER-GUIDE.md](USER-GUIDE.md) | 日常流程：每步何时做、为什么、怎么做 |
 | [TECHNICAL-REFERENCE.md](TECHNICAL-REFERENCE.md) | 原理、工具配置、错误处理、限制 |
 | [playbook/00-INDEX.md](playbook/00-INDEX.md) | 个人软件工程规范正文（6 章覆盖全部 12 工程领域，条文逐条可追溯） |
-| [rules/rules.yaml](rules/rules.yaml) | 30 条种子规则，含标准来源、级别、自动/人工执行方式 |
+| [rules/rules.yaml](rules/rules.yaml) | V1.0 完整可执行规则库（44 条 / 12 领域 / `web`·`ai-app`·`cli`·`lib` 4 套模板，含通俗解释与人工检查步骤） |
+| [audit/independent-verification-report.md](audit/independent-verification-report.md) | V1.0 独立复核与全量验收报告（条款验真、门禁与测试结果、诚实边界声明） |
 | [global-skills/plain-language-explainer/](global-skills/plain-language-explainer/) | 全局沟通技能：先结论、解释术语、举例、区分事实与建议 |
 | [agent-rules/AGENTS.global.md](agent-rules/AGENTS.global.md) | DSH 用户级全局规则（精简） |
 | [agent-rules/AGENTS.project-template.md](agent-rules/AGENTS.project-template.md) | 项目级 AGENTS.md 模板 |
