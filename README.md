@@ -11,15 +11,15 @@
 | 阶段 | 内容 | 状态 |
 |---|---|---|
 | 第一阶段 | 资料审计与完整性检查 | ✅ 已完成（2026-11-25） |
-| 第二阶段 | 四份资料独立研究 | ⏳ 未开始 |
-| 第三阶段 | 标准交叉对照矩阵 | ⏳ 未开始 |
-| 第四阶段 | 个人软件工程规范 | ⏳ 未开始 |
-| 第五阶段 | 规范落地字段与规则库 | 🟡 种子规则（30 条）已建立，完整库待补 |
-| 第六阶段 | 自动化质量门禁 | ✅ 最小可运行版已完成 |
-| 第七阶段 | AI 编程工作流与 Agent 规则 | ✅ 8 个技能 + 全局/项目规则 + 模板已完成 |
-| 独立审核 | 对照原始资料复核 | ⏳ 未开始 |
+| 第二阶段 | 四份资料独立研究 | ✅ 已完成（2026-11-30，`analysis/01..04*.md`，零伪造条款） |
+| 第三阶段 | 标准交叉对照矩阵 | ✅ 已完成（2026-11-30，`crosswalk/standards-crosswalk.md`） |
+| 第四阶段 | 个人软件工程规范正文 | ⏳ 待完成（M2：`playbook/`） |
+| 第五阶段 | 规范落地字段与规则库 | 🟡 种子规则（30 条）已建立，完整库 v2 与 4 类项目模板待补（M3） |
+| 第六阶段 | 自动化质量门禁与执行前审批 | ✅ 门禁 + P0 加密人工审批与执行前拦截已完成（待补 `gate.artifacts`/`mypy`） |
+| 第七阶段 | AI 编程工作流与 Agent 规则 | ✅ 8 个技能 + 通用全局/项目规则 + DSH/Hook 拦截已落地 |
+| 独立审核 | 对照原始资料复核 | 🟡 条款自动反查脚本已上线（`tools/verify_citations.py`），完整终审待 M4 收口 |
 
-> 当前交付的是“可运行的工程设施骨架 + 种子规则”，不是完整 Playbook。完整规范条文仍由第二至第四阶段补全；设施不依赖这些文档才能运行。
+> M1（第二 + 第三阶段）已完成并通过自动化条款反查与链接校验；接下来按 M2（`playbook/` 规范正文）→ M3（完整规则库 v2 + 4 类项目模板）→ M4（独立终审）逐步收口。
 
 ## Agent 工程设施
 
@@ -49,9 +49,15 @@
 | [docs/TEST-REPORT.md](docs/TEST-REPORT.md) | 测试报告（真实运行结果） |
 | [docs/KNOWN-LIMITATIONS.md](docs/KNOWN-LIMITATIONS.md) | 已知限制 |
 
-## 第一阶段产物
+## 第一至三阶段研究与交叉对照产物
 
 - [资料审计与完整性检查](analysis/00-source-inventory.md)：逐文件来源、版本、权威性、完整性、可用性与缺口。
+- [01 · NIST SP 800-218 (SSDF v1.1) 独立研究](analysis/01-NIST-SSDF.md)：4 组 19 实践 42 任务全量解析与个人+AI 裁剪。
+- [02 · OWASP ASVS 5.0.0 独立研究](analysis/02-OWASP-ASVS.md)：17 章 80 节 345 要求分级拆解与高危域精选基线。
+- [03 · OWASP SAMM 2.2.0 与 AI 辅助开发指南独立研究](analysis/03-OWASP-SAMM.md)：5 功能 15 实践 30 流 + AI 专项风险（架构漂移、幻觉包、数据外泄、审批边界）。
+- [04 · Google Engineering Practices 独立研究](analysis/04-Google-Engineering-Practices.md)：14 篇代码审查实践全量梳理与单人+AI 角色映射。
+- [四标准交叉对照矩阵](crosswalk/standards-crosswalk.md)：12 大工程领域 × 四套标准双向映射、4 类项目类型裁剪与显式 NA 登记。
+- [条款引用自动反查结果](audit/citation-verification.json)：由 [tools/verify_citations.py](tools/verify_citations.py) 逐条核验全部标准编号真实存在。
 - [资料来源清单](sources/SOURCE-INVENTORY.md)：可人工核对的来源与哈希清单。
 - [source-manifest.csv](sources/source-manifest.csv)：336 个资料文件的路径、大小、SHA-256。
 - [工程约束差距分析](analysis/05-constraint-gap-analysis.md)：现有 30 条规则的覆盖、缺口与实施顺序。

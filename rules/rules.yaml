@@ -690,7 +690,7 @@ rules:
     source:
       - standard: Google Engineering Practices
         version: "archived-master"
-        ref: review/standard.md
+        ref: review/reviewer/standard.md
       - standard: NIST SSDF
         version: "1.1"
         ref: PW.7.1

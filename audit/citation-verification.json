@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-11-30T13:39:02Z",
+  "ok": true,
+  "errors": [],
+  "official_totals": {
+    "nist_ssdf_tasks": 42,
+    "asvs_requirements": 345,
+    "asvs_sections": 80,
+    "samm_streams": 30,
+    "google_docs": 14
+  },
+  "cited_unique_counts": {
+    "nist_ssdf_tasks": 42,
+    "asvs_requirements": 64,
+    "asvs_sections": 49,
+    "samm_streams": 30,
+    "google_docs": 13
+  },
+  "missing_nist_tasks_in_research": [],
+  "missing_samm_streams_in_research": [],
+  "files": [
+    {
+      "file": "analysis/01-NIST-SSDF.md",
+      "nist_tasks": 42,
+      "asvs_reqs": 0,
+      "asvs_sections": 0,
+      "samm_streams": 0,
+      "google_docs": 0
+    },
+    {
+      "file": "analysis/02-OWASP-ASVS.md",
+      "nist_tasks": 0,
+      "asvs_reqs": 59,
+      "asvs_sections": 47,
+      "samm_streams": 0,
+      "google_docs": 0
+    },
+    {
+      "file": "analysis/03-OWASP-SAMM.md",
+      "nist_tasks": 0,
+      "asvs_reqs": 0,
+      "asvs_sections": 1,
+      "samm_streams": 30,
+      "google_docs": 0
+    },
+    {
+      "file": "analysis/04-Google-Engineering-Practices.md",
+      "nist_tasks": 0,
+      "asvs_reqs": 0,
+      "asvs_sections": 0,
+      "samm_streams": 0,
+      "google_docs": 13
+    },
+    {
+      "file": "crosswalk/standards-crosswalk.md",
+      "nist_tasks": 39,
+      "asvs_reqs": 54,
+      "asvs_sections": 11,
+      "samm_streams": 29,
+      "google_docs": 9
+    },
+    {
+      "file": "rules/rules.yaml",
+      "nist_tasks": 16,
+      "asvs_reqs": 21,
+      "asvs_sections": 0,
+      "samm_streams": 8,
+      "google_docs": 3
+    }
+  ]
+}
