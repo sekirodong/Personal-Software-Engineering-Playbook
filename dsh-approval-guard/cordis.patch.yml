@@ -1,0 +1,11 @@
+# Personal Software Engineering Playbook — DSH Pre-Execution Approval Guard
+# Mounted via user profile (~/.dsh/profiles/desktop/cordis.patch.yml); never modifies DSH installation directory.
+- insert:
+    - id: playbook-approval-guard
+      name: 'dsh-approval-guard'
+      config:
+        # "ask": pop up DSH native one-shot human approval card when plan.md exists without a signed grant
+        # "deny": strictly block until human signs artifacts/approval.json via approve.py
+        onMissingGrant: ask
+        # Only enforce high-risk workflow rules inside projects initialized with Playbook (docs/standards/rules.yaml or automation/approval.py)
+        onlyPlaybookProjects: true

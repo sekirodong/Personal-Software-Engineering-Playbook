@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.githooks/gate.env
+artifacts/gate-*.json
+artifacts/last-gate.json
+artifacts/gitleaks.json
+artifacts/deps-osv.json

@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-11-30T07:46:44Z",
+  "ok": true,
+  "errors": [],
+  "rules": {
+    "rules": 30,
+    "profiles": {
+      "web": 30,
+      "cli": 27
+    }
+  },
+  "skills": [
+    {
+      "name": "feature-planning",
+      "description_len": 279,
+      "sections": 8
+    },
+    {
+      "name": "architecture-review",
+      "description_len": 303,
+      "sections": 8
+    },
+    {
+      "name": "secure-coding",
+      "description_len": 290,
+      "sections": 8
+    },
+    {
+      "name": "code-review",
+      "description_len": 202,
+      "sections": 8
+    },
+    {
+      "name": "security-audit",
+      "description_len": 273,
+      "sections": 8
+    },
+    {
+      "name": "testing",
+      "description_len": 226,
+      "sections": 8
+    },
+    {
+      "name": "release-check",
+      "description_len": 212,
+      "sections": 8
+    },
+    {
+      "name": "incident-response",
+      "description_len": 228,
+      "sections": 8
+    }
+  ]
+}

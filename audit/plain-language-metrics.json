@@ -1,0 +1,88 @@
+[
+  {
+    "name": "scenario-1-neural-network",
+    "before": {
+      "chars_no_space": 105,
+      "sentences": 2,
+      "avg_sentence_chars": 52.5,
+      "unique_acronyms": 0,
+      "acronyms": [],
+      "example_markers": 0
+    },
+    "after": {
+      "chars_no_space": 614,
+      "sentences": 14,
+      "avg_sentence_chars": 43.9,
+      "unique_acronyms": 1,
+      "acronyms": [
+        "MNIST"
+      ],
+      "example_markers": 3
+    }
+  },
+  {
+    "name": "scenario-2-hook-ci-gate",
+    "before": {
+      "chars_no_space": 150,
+      "sentences": 1,
+      "avg_sentence_chars": 150.0,
+      "unique_acronyms": 2,
+      "acronyms": [
+        "CD",
+        "CI"
+      ],
+      "example_markers": 0
+    },
+    "after": {
+      "chars_no_space": 727,
+      "sentences": 14,
+      "avg_sentence_chars": 51.9,
+      "unique_acronyms": 2,
+      "acronyms": [
+        "CD",
+        "CI"
+      ],
+      "example_markers": 3
+    }
+  },
+  {
+    "name": "scenario-3-test-report",
+    "before": {
+      "chars_no_space": 1910,
+      "sentences": 26,
+      "avg_sentence_chars": 73.5,
+      "unique_acronyms": 9,
+      "acronyms": [
+        "AGENTS",
+        "API",
+        "DSH",
+        "HTTPS",
+        "KNOWN",
+        "LIMITATIONS",
+        "PASS",
+        "SAST",
+        "SQL"
+      ],
+      "example_markers": 0
+    },
+    "after": {
+      "chars_no_space": 1164,
+      "sentences": 37,
+      "avg_sentence_chars": 31.5,
+      "unique_acronyms": 10,
+      "acronyms": [
+        "AGENTS",
+        "AI",
+        "API",
+        "CI",
+        "DEGRADED",
+        "DSH",
+        "GHSA",
+        "PASS",
+        "PYSEC",
+        "SQL"
+      ],
+      "example_markers": 1
+    }
+  }
+]

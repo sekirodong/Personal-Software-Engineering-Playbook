@@ -1,0 +1,14 @@
+title = "playbook repository"
+[extend]
+useDefault = true
+
+# Intentional bad samples and generated evidence may contain obviously fake credentials.
+# Never place real credentials in these paths.
+[allowlist]
+paths = [
+  '''simulation/bad-samples/.*''',
+  '''simulation/evidence/.*''',
+  '''simulation/.*/artifacts/.*''',
+  '''artifacts/.*''',
+  '''tools/_vendor/.*''',
+]

@@ -1,0 +1,67 @@
+﻿=== good commit ===
+git : gate: PASS  (D:\AI\AI\dsh-blue\Personal-Software-Engineering-Playbook\simulation\login-app\artifacts\gate-2026112
+5-214144.json)
+所在位置 行:11 字符: 9
++ $good = git commit -m "feat: initial login demo with auth, sqlite and ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (gate: PASS  (D:...25-214144.json):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  [PASS] secrets.gitleaks: 未发现密钥
+  [PASS] policy: 策略模式扫描无命中
+  [PASS] lint.ruff: ruff 通过
+  [PASS] tests.pytest: 测试通过
+  [PASS] deps.osv: 依赖扫描通过
+  [FAIL] diff.scope: 变更 45 个文件 / 约 3291 行；阈值 20 文件或 1200 行
+  [PASS] plan.artifact: plan.md 存在
+  [PASS] approval.artifact: 已批准: human:project-owner
+[master (root-commit) f1d6891] feat: initial login demo with auth, sqlite and https api client
+ 45 files changed, 3291 insertions(+)
+ create mode 100644 .agents/skills/architecture-review/SKILL.md
+ create mode 100644 .agents/skills/code-review/SKILL.md
+ create mode 100644 .agents/skills/feature-planning/SKILL.md
+ create mode 100644 .agents/skills/incident-response/SKILL.md
+ create mode 100644 .agents/skills/release-check/SKILL.md
+ create mode 100644 .agents/skills/secure-coding/SKILL.md
+ create mode 100644 .agents/skills/security-audit/SKILL.md
+ create mode 100644 .agents/skills/testing/SKILL.md
+ create mode 100644 .dsh/skills/architecture-review/SKILL.md
+ create mode 100644 .dsh/skills/code-review/SKILL.md
+ create mode 100644 .dsh/skills/feature-planning/SKILL.md
+ create mode 100644 .dsh/skills/incident-response/SKILL.md
+ create mode 100644 .dsh/skills/release-check/SKILL.md
+ create mode 100644 .dsh/skills/secure-coding/SKILL.md
+ create mode 100644 .dsh/skills/security-audit/SKILL.md
+ create mode 100644 .dsh/skills/testing/SKILL.md
+ create mode 100644 .env.example
+ create mode 100644 .githooks/pre-commit
+ create mode 100644 .githooks/pre-push
+ create mode 100644 .gitignore
+ create mode 100644 .gitleaks.toml
+ create mode 100644 AGENTS.md
+ create mode 100644 app/__init__.py
+ create mode 100644 app/api_client.py
+ create mode 100644 app/auth.py
+ create mode 100644 app/db.py
+ create mode 100644 app/service.py
+ create mode 100644 app/settings.py
+ create mode 100644 artifacts/approval.json
+ create mode 100644 automation/dep_scan.py
+ create mode 100644 automation/gate.py
+ create mode 100644 automation/policy.py
+ create mode 100644 docs/standards/DEPLOYMENT.json
+ create mode 100644 docs/standards/rules.yaml
+ create mode 100644 evidence/good-commit.txt
+ create mode 100644 plan.md
+ create mode 100644 pyproject.toml
+ create mode 100644 requirements-dev.txt
+ create mode 100644 requirements.txt
+ create mode 100644 tests/conftest.py
+ create mode 100644 tests/test_api_client.py
+ create mode 100644 tests/test_auth.py
+ create mode 100644 tests/test_db.py
+ create mode 100644 tests/test_service.py
+ create mode 100644 tests/test_settings.py
+
+
+EXIT=0

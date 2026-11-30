@@ -1,0 +1,4 @@
+# Runtime dependencies: standard library only.
+# Add pinned third-party packages here, then run:
+#   python automation/dep_scan.py --file requirements.txt
+pyyaml==5.3

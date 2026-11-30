@@ -1,0 +1,10 @@
+#!/bin/sh
+# Pre-push gate: full scan + review evidence required.
+set -e
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT"
+if [ -f .githooks/gate.env ]; then
+  . .githooks/gate.env
+fi
+PY="${DSH_PYTHON:-python}"
+exec "$PY" automation/gate.py --all --require-review --strict

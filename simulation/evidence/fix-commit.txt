@@ -1,0 +1,19 @@
+﻿git : gate: PASS  (D:\AI\AI\dsh-blue\Personal-Software-Engineering-Playbook\simulation\login-app\artifacts\gate-2026112
+5-215425.json)
+所在位置 行:9 字符: 11
++ $commit = git commit -m "fix: normalize login email, add session expi ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (gate: PASS  (D:...25-215425.json):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  [PASS] secrets.gitleaks: 未发现密钥
+  [PASS] policy: 策略模式扫描无命中
+  [PASS] lint.ruff: ruff 通过
+  [PASS] tests.pytest: 测试通过
+  [PASS] deps.osv: 依赖扫描通过
+  [PASS] diff.scope: 变更 9 个文件 / 约 412 行；阈值 20 文件或 1200 行
+[master 5b86793] fix: normalize login email, add session expiry and harden api client
+ 9 files changed, 113 insertions(+), 22 deletions(-)
+ create mode 100644 app/__main__.py
+
+EXIT=0

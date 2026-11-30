@@ -1,0 +1,9 @@
+{
+  "approved_by": "human:project-owner",
+  "timestamp": "2026-11-25T21:30:00+08:00",
+  "scope": [
+    "initial implementation of login demo (auth, db, settings, api client)"
+  ],
+  "decision": "approved",
+  "notes": "Simulation approval record. Real approvals must be recorded by the accountable human."
+}

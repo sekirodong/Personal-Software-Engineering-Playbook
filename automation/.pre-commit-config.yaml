@@ -1,0 +1,22 @@
+# Optional: use with `pip install pre-commit && pre-commit install`.
+# The native hook in automation/hooks/pre-commit is the default, dependency-free path.
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6
+    hooks:
+      - id: ruff
+      - id: ruff-format
+
+  - repo: local
+    hooks:
+      - id: playbook-gate
+        name: playbook gate (secrets, policy, tests)
+        entry: python automation/gate.py --staged
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]

@@ -1,0 +1,17 @@
+{
+  "playbook_root": "D:\\AI\\AI\\dsh-blue\\Personal-Software-Engineering-Playbook",
+  "profile": "web",
+  "rules": 30,
+  "skills": [
+    "feature-planning",
+    "architecture-review",
+    "secure-coding",
+    "code-review",
+    "security-audit",
+    "testing",
+    "release-check",
+    "incident-response"
+  ],
+  "deployed_at": "2026-11-25T13:28:12Z",
+  "rules_source": "D:\\AI\\AI\\dsh-blue\\Personal-Software-Engineering-Playbook\\rules\\rules.yaml"
+}

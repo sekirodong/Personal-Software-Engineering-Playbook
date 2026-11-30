@@ -1,0 +1,72 @@
+{
+  "reviewer": "reviewer-agent-02",
+  "author": "developer-agent-01",
+  "commit": "5b8679392caa37c601751fb0486e060976416247",
+  "verdict": "approve",
+  "blocking": [],
+  "non_blocking": [
+    {
+      "file": "app/auth.py",
+      "issue": "登录仍无速率限制或失败计数（SEC-006 SHOULD）；plan 已把「无限速」记录为后续项。",
+      "suggestion": "生产前补账号+IP 维度限速与失败计数，并添加滥用测试。"
+    },
+    {
+      "file": "app/auth.py",
+      "issue": "登录时用户不存在会短路跳过 scrypt 校验，仍存在基于时序的邮箱枚举差异。",
+      "suggestion": "对不存在用户也执行一次固定假哈希校验，再返回统一错误。"
+    },
+    {
+      "file": "app/auth.py",
+      "issue": "会话令牌仍以明文存库，24h 过期已加，但无主动撤销/轮换（plan 已记录）。",
+      "suggestion": "库中改存令牌摘要（如 SHA-256），补充注销/撤销路径与轮换策略。"
+    },
+    {
+      "file": "app/settings.py",
+      "issue": "session_secret 只校验非空，未校验长度/熵；api_base 仍有默认示例域 https://api.example.com。",
+      "suggestion": "session_secret 要求 >=32 字节高熵；第三方 base 改为必填，避免静默指向示例域。"
+    },
+    {
+      "file": "app/__main__.py",
+      "issue": "新增入口直接调用 db.connect/db.init_db，与 AGENTS.md §2「入口不得直接访问数据库」字面冲突（仅初始化 schema，无业务逻辑）。",
+      "suggestion": "把引导逻辑封装为 service.bootstrap()/app/bootstrap 层，或在文档中明确 __main__ 为 demo 基础设施入口。"
+    },
+    {
+      "file": "app/db.py",
+      "issue": "sessions 表新增 expires_at NOT NULL 但无迁移；使用旧版本创建的 app.db 会因缺列抛 OperationalError。plan 的回滚方式是删除本地 app.db，模拟项目可接受。",
+      "suggestion": "升级时删除 app.db 重建；后续引入 schema 版本号与轻量迁移。"
+    },
+    {
+      "file": "app/db.py",
+      "issue": "过期会话只被拒绝、不被删除，sessions 表会持续增长；另外 expires_at 若为无时区字符串，与 aware now 比较会抛 TypeError。",
+      "suggestion": "定期清理过期行并加索引；解析后统一时区或捕获 TypeError。"
+    },
+    {
+      "file": "artifacts/approval.json",
+      "issue": "批准记录是 21:30「初始实现」范围，本次认证/会话修复未单独记录批准（scope 可解释为已覆盖，故不阻塞）。",
+      "suggestion": "为后续高风险修复补一条覆盖本次变更的批准记录。"
+    },
+    {
+      "file": "artifacts/last-gate.json",
+      "issue": "提交后 --all 产物 changed_files 仅 artifacts/review.json，diff.scope 未度量本提交的 9 个文件；pre-commit staged 产物（gate-20261125-215425.json）已覆盖这 9 个文件。",
+      "suggestion": "后续保留覆盖提交 diff 的 pre-commit 产物，避免 --all 记录出现仅含审查文件的空 diff。"
+    }
+  ],
+  "tests_checked": [
+    "tests/test_auth.py（7 个，含 test_login_normalizes_email、test_duplicate_email_is_rejected、test_expired_session_is_rejected、畸形 hash）",
+    "tests/test_service.py（3 个，含跨用户读取拒绝）",
+    "tests/test_db.py（4 个，含 test_foreign_keys_enabled、注入字符串）",
+    "tests/test_api_client.py（5 个，含 Bearer 头断言、HTTPError、非 JSON、超大响应）",
+    "tests/test_settings.py（3 个，缺失密钥/非 HTTPS 失败关闭）",
+    "python -m pytest -q（PYTHONPATH=tools/_vendor）：22 passed / 0 failed",
+    "artifacts/gate-20261125-215425.json（mode=staged，9 文件，verdict=pass）",
+    "artifacts/last-gate.json（mode=all，HEAD，verdict=pass，pytest 22）"
+  ],
+  "unverified": [
+    "ruff 未安装（python -m ruff 报 No module named ruff），QUA-001 未独立验证，仅采信 gate 产物中的 ruff pass。",
+    "gitleaks 未安装，SEC-001 未独立扫描；采信 gate 产物：staged 4.5KB 与 HEAD 全树 143KB 均 no leaks。",
+    "未运行 automation/gate.py --all（会写 artifacts/，超出只读范围）；以现有 gate 产物 + 自跑 pytest 为证据。",
+    "项目无 HTTP/路由层，SEC-008 的 Cookie 标志与 SEC-014 的面向用户通用错误无法验证。",
+    "未对真实第三方 API 验证 TLS 证书校验与 5s 超时，仅静态确认强制 HTTPS、无 verify=False、timeout 默认 5.0。",
+    "未验证既有旧 schema app.db 的实际升级行为，仅静态判断缺 expires_at 列会报错。"
+  ]
+}

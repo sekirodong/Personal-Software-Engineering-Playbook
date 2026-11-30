@@ -1,0 +1,10 @@
+#!/bin/sh
+# Pre-commit gate. Install with: git config core.hooksPath .githooks
+set -e
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT"
+if [ -f .githooks/gate.env ]; then
+  . .githooks/gate.env
+fi
+PY="${DSH_PYTHON:-python}"
+exec "$PY" automation/gate.py --staged

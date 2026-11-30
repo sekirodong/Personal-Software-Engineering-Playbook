@@ -1,0 +1,20 @@
+﻿=== apply bad change ===
+gate: FAIL  (D:\AI\AI\dsh-blue\Personal-Software-Engineering-Playbook\simulation\login-app\artifacts\gate-20261125-214152.json)
+  [FAIL] secrets.gitleaks: 1 个疑似密钥
+        SEC-001 D:/AI/AI/dsh-blue/Personal-Software-Engineering-Playbook/simulation/login-app/app/settings.py:8 Uncovered a GitHub Personal Access Token, potentially leading to unauthorized repository access and sensitive content exposure.
+  [FAIL] policy.SEC-005: 2 处命中 SEC-005
+        SEC-005 app/auth.py:13 密码使用弱哈希（md5/sha1）
+        SEC-005 app/auth.py:17 密码使用弱哈希（md5/sha1）
+  [PASS] lint.ruff: ruff 通过
+  [FAIL] tests.pytest: 测试失败
+  [FAIL] deps.osv: 4 个已知漏洞
+          
+          
+          
+          
+  [PASS] diff.scope: 变更 7 个文件 / 约 225 行；阈值 20 文件或 1200 行
+  [PASS] plan.artifact: plan.md 存在
+  [PASS] approval.artifact: 已批准: human:project-owner
+
+
+EXIT=1

@@ -1,0 +1,25 @@
+# Local OS-specific gate binaries & vendored wheels (reinstall via `python tools/install_gate_tools.py`)
+tools/bin/
+tools/_vendor/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & human offline signing keys
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+.playbook-auth/
+*approver_ed25519
+
+# Machine-local hook environment & temporary simulation sandboxes
+**/.githooks/gate.env
+simulation/init-check/
+simulation/quickstart-check/
+simulation/login-app/app.db

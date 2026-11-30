@@ -1,0 +1,36 @@
+{
+  "asvs": {
+    "OWASP-ASVS-5.0.0-en.json": {
+      "local_sha256": "bcdbec214d70abcfad9284a31d4f9e5134305831d628aad3aa85d7e26626cb35",
+      "release_tag_sha256": "bcdbec214d70abcfad9284a31d4f9e5134305831d628aad3aa85d7e26626cb35",
+      "identical_to_release_tag": true,
+      "local_bytes": 149407,
+      "release_bytes": 149407
+    },
+    "OWASP-ASVS-5.0.0-en.csv": {
+      "local_sha256": "98c8fe911b9edb403af8ee05d3ce8201ecac2659e313b053890a62847cdcf680",
+      "release_tag_sha256": "98c8fe911b9edb403af8ee05d3ce8201ecac2659e313b053890a62847cdcf680",
+      "identical_to_release_tag": true,
+      "local_bytes": 105100,
+      "release_bytes": 105100
+    }
+  },
+  "samm": {
+    "release_tag": "v2.2.0",
+    "release_commit": "21352e0fc79a6764abcd83a008690e32d2d5a3fe",
+    "develop_files": 302,
+    "release_files": 302,
+    "identical_files": 298,
+    "only_in_develop_snapshot": [],
+    "only_in_release_tag": [],
+    "changed_files": [
+      "activities/D-TA-2-A.yml",
+      "activities/D-TA-2-B.yml",
+      "activities/G-EG-3-A.yml",
+      "activities/G-SM-3-B.yml"
+    ],
+    "model_identical": false,
+    "root_files_only_in_develop": [],
+    "root_files_only_in_release": []
+  }
+}

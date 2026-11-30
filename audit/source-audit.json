@@ -1,0 +1,1057 @@
+{
+  "pack_root": "D:\\AI\\AI\\dsh-blue\\开发协议\\engineering_standards_download_helper\\engineering_source_helper\\engineering-standards-sources",
+  "file_count": 336,
+  "total_bytes": 1040452,
+  "duplicate_content": [],
+  "asvs": {
+    "json": {
+      "file": "OWASP-ASVS-5.0.0-en.json",
+      "version": "5.0.0",
+      "name": "Application Security Verification Standard Project",
+      "chapters": 17,
+      "sections": 80,
+      "requirements": 345,
+      "unique_ids": 345,
+      "duplicate_ids": [],
+      "levels": {
+        "1": 70,
+        "2": 183,
+        "3": 92
+      },
+      "description_chars": 81982,
+      "chapter_table": [
+        {
+          "shortcode": "V1",
+          "name": "Encoding and Sanitization",
+          "sections": 5,
+          "requirements": 30
+        },
+        {
+          "shortcode": "V2",
+          "name": "Validation and Business Logic",
+          "sections": 4,
+          "requirements": 13
+        },
+        {
+          "shortcode": "V3",
+          "name": "Web Frontend Security",
+          "sections": 7,
+          "requirements": 31
+        },
+        {
+          "shortcode": "V4",
+          "name": "API and Web Service",
+          "sections": 4,
+          "requirements": 16
+        },
+        {
+          "shortcode": "V5",
+          "name": "File Handling",
+          "sections": 4,
+          "requirements": 13
+        },
+        {
+          "shortcode": "V6",
+          "name": "Authentication",
+          "sections": 8,
+          "requirements": 47
+        },
+        {
+          "shortcode": "V7",
+          "name": "Session Management",
+          "sections": 6,
+          "requirements": 19
+        },
+        {
+          "shortcode": "V8",
+          "name": "Authorization",
+          "sections": 4,
+          "requirements": 13
+        },
+        {
+          "shortcode": "V9",
+          "name": "Self-contained Tokens",
+          "sections": 2,
+          "requirements": 7
+        },
+        {
+          "shortcode": "V10",
+          "name": "OAuth and OIDC",
+          "sections": 7,
+          "requirements": 36
+        },
+        {
+          "shortcode": "V11",
+          "name": "Cryptography",
+          "sections": 7,
+          "requirements": 24
+        },
+        {
+          "shortcode": "V12",
+          "name": "Secure Communication",
+          "sections": 3,
+          "requirements": 12
+        },
+        {
+          "shortcode": "V13",
+          "name": "Configuration",
+          "sections": 4,
+          "requirements": 21
+        },
+        {
+          "shortcode": "V14",
+          "name": "Data Protection",
+          "sections": 3,
+          "requirements": 13
+        },
+        {
+          "shortcode": "V15",
+          "name": "Secure Coding and Architecture",
+          "sections": 4,
+          "requirements": 21
+        },
+        {
+          "shortcode": "V16",
+          "name": "Security Logging and Error Handling",
+          "sections": 5,
+          "requirements": 17
+        },
+        {
+          "shortcode": "V17",
+          "name": "WebRTC",
+          "sections": 3,
+          "requirements": 12
+        }
+      ]
+    },
+    "csv": {
+      "file": "OWASP-ASVS-5.0.0-en.csv",
+      "bom": false,
+      "header": [
+        "chapter_id",
+        "chapter_name",
+        "section_id",
+        "section_name",
+        "req_id",
+        "req_description",
+        "L"
+      ],
+      "rows": 345,
+      "duplicate_ids": [],
+      "comparison_vs_json": {
+        "rows": 345,
+        "json_requirements": 345,
+        "id_only_in_csv": [],
+        "id_only_in_json": [],
+        "description_mismatch": [],
+        "level_mismatch": [],
+        "all_descriptions_identical": true,
+        "all_levels_identical": true
+      }
+    },
+    "markdown": {
+      "file": "OWASP-ASVS-5.0.0-en.md",
+      "bytes": 95236,
+      "requirements_rendered": 345,
+      "json_requirements": 345,
+      "matches_json_count": true,
+      "chapters_rendered": 17
+    }
+  },
+  "nist_community_markdown": {
+    "file": "NIST-SSDF-1.1-community-markdown.md",
+    "bytes": 36724,
+    "lines": 733,
+    "utf8_ok": true,
+    "headings": 13,
+    "has_table1_pointer": true,
+    "table1_pointer_target": "nist-ssdf-practices.md",
+    "task_id_occurrences": 0,
+    "practice_id_occurrences": 0,
+    "phrase_hits": {
+      "Table 1: The Secure Software Development Framework (SSDF) Version 1.1": 2,
+      "Removed in this Markdown Version": 1,
+      "This document defines version 1.1": 1,
+      "February 2022": 2
+    }
+  },
+  "samm_ai_markdown": {
+    "file": "OWASP-SAMM-AI-Assisted-Development.md",
+    "bytes": 67052,
+    "lines": 680,
+    "front_matter": {
+      "title": "\"SAMM Guidance for AI-Assisted Development\"",
+      "description": "\"How to apply SAMM security practices when software is developed with AI coding assistants and agents, per stream and maturity level\"",
+      "weight": "5",
+      "toc": "true",
+      "aliases": ""
+    },
+    "headings": 21,
+    "internal_links": 0,
+    "keywords": {
+      "agent": 35,
+      "prompt injection": 4,
+      "permission": 11,
+      "review": 43,
+      "MUST": 0
+    }
+  },
+  "google": {
+    "markdown_files": 14,
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 1568,
+        "words": 194,
+        "front_matter": false
+      },
+      {
+        "path": "review/developer/cl-descriptions.md",
+        "bytes": 8007,
+        "words": 1324,
+        "front_matter": false
+      },
+      {
+        "path": "review/developer/handling-comments.md",
+        "bytes": 4367,
+        "words": 717,
+        "front_matter": false
+      },
+      {
+        "path": "review/developer/index.md",
+        "bytes": 647,
+        "words": 95,
+        "front_matter": false
+      },
+      {
+        "path": "review/developer/small-cls.md",
+        "bytes": 12289,
+        "words": 2010,
+        "front_matter": false
+      },
+      {
+        "path": "review/emergencies.md",
+        "bytes": 3157,
+        "words": 536,
+        "front_matter": false
+      },
+      {
+        "path": "review/index.md",
+        "bytes": 2767,
+        "words": 436,
+        "front_matter": false
+      },
+      {
+        "path": "review/reviewer/comments.md",
+        "bytes": 4432,
+        "words": 704,
+        "front_matter": false
+      },
+      {
+        "path": "review/reviewer/index.md",
+        "bytes": 786,
+        "words": 120,
+        "front_matter": false
+      },
+      {
+        "path": "review/reviewer/looking-for.md",
+        "bytes": 11330,
+        "words": 1909,
+        "front_matter": false
+      },
+      {
+        "path": "review/reviewer/navigate.md",
+        "bytes": 4157,
+        "words": 723,
+        "front_matter": false
+      },
+      {
+        "path": "review/reviewer/pushback.md",
+        "bytes": 4369,
+        "words": 711,
+        "front_matter": false
+      },
+      {
+        "path": "review/reviewer/speed.md",
+        "bytes": 7154,
+        "words": 1184,
+        "front_matter": false
+      },
+      {
+        "path": "review/reviewer/standard.md",
+        "bytes": 5745,
+        "words": 948,
+        "front_matter": false
+      }
+    ],
+    "internal_md_links": 54,
+    "broken_internal_md_links": [],
+    "license_head": "Creative Commons Legal Code",
+    "has_readme": true,
+    "readme_excerpt": "# Google Engineering Practices Documentation\n\nGoogle has many generalized engineering practices that cover all languages and\nall projects. These documents represent our collective experience of various\nbest practices that we have developed over time. It is possible that open source\nprojects or other organizations would benefit from this knowledge, so we work to\nmake it available publicly when possible.\n\nCurrently this contains the following documents:\n\n*   [Google's Code Review Guidelines](review/index.md), which are actually two\n    separate sets of documents:\n    *   [The Code Reviewer's Guide](review/reviewer/index.md)\n    *   [The Change Author's Guide](review/developer/index.md)\n\n## Terminology\n\nThere is some Google-internal terminology used in some of these documents, which\nwe clarif"
+  },
+  "nist_official_xlsx": {
+    "file": "NIST.SP.800-218.ssdf-table.xlsx",
+    "sheets": [
+      "SSDF",
+      "Groups",
+      "Practices",
+      "References"
+    ],
+    "tasks": 42,
+    "unique_task_ids": 42,
+    "duplicate_task_ids": [],
+    "groups": {
+      "PO": 13,
+      "PS": 4,
+      "PW": 16,
+      "RV": 9
+    },
+    "practices": 19,
+    "references": 28,
+    "group_descriptions": 4,
+    "task_ids": [
+      "PO.1.1",
+      "PO.1.2",
+      "PO.1.3",
+      "PO.2.1",
+      "PO.2.2",
+      "PO.2.3",
+      "PO.3.1",
+      "PO.3.2",
+      "PO.3.3",
+      "PO.4.1",
+      "PO.4.2",
+      "PO.5.1",
+      "PO.5.2",
+      "PS.1.1",
+      "PS.2.1",
+      "PS.3.1",
+      "PS.3.2",
+      "PW.1.1",
+      "PW.1.2",
+      "PW.1.3",
+      "PW.2.1",
+      "PW.4.1",
+      "PW.4.2",
+      "PW.4.4",
+      "PW.5.1",
+      "PW.6.1",
+      "PW.6.2",
+      "PW.7.1",
+      "PW.7.2",
+      "PW.8.1",
+      "PW.8.2",
+      "PW.9.1",
+      "PW.9.2",
+      "RV.1.1",
+      "RV.1.2",
+      "RV.1.3",
+      "RV.2.1",
+      "RV.2.2",
+      "RV.3.1",
+      "RV.3.2",
+      "RV.3.3",
+      "RV.3.4"
+    ],
+    "task_table": [
+      {
+        "task_id": "PO.1.1",
+        "sheet_row": 2,
+        "practice": "Define Security Requirements for Software Development (PO.1): Ensure that security requirements for software development are known at all times so that they can be taken into account throughout the SDLC and duplication of effort can be minimized because the requirements information can be collected once and shared. This includes requirements from internal sources (e.g., the organization’s policies, business objectives, and risk management strategy) and external sources (e.g., applicable laws and regulations).",
+        "text_chars": 171,
+        "text_head": "PO.1.1: Identify and document all security requirements for the organization’s software development infrastructures and processes, and maintain the requirements",
+        "examples_chars": 723,
+        "references_chars": 553
+      },
+      {
+        "task_id": "PO.1.2",
+        "sheet_row": 3,
+        "practice": "Define Security Requirements for Software Development (PO.1): Ensure that security requirements for software development are known at all times so that they can be taken into account throughout the SDLC and duplication of effort can be minimized because the requirements information can be collected once and shared. This includes requirements from internal sources (e.g., the organization’s policies, business objectives, and risk management strategy) and external sources (e.g., applicable laws and regulations).",
+        "text_chars": 141,
+        "text_head": "PO.1.2: Identify and document all security requirements for organization-developed software to meet, and maintain the requirements over time.",
+        "examples_chars": 1742,
+        "references_chars": 697
+      },
+      {
+        "task_id": "PO.1.3",
+        "sheet_row": 4,
+        "practice": "Define Security Requirements for Software Development (PO.1): Ensure that security requirements for software development are known at all times so that they can be taken into account throughout the SDLC and duplication of effort can be minimized because the requirements information can be collected once and shared. This includes requirements from internal sources (e.g., the organization’s policies, business objectives, and risk management strategy) and external sources (e.g., applicable laws and regulations).",
+        "text_chars": 185,
+        "text_head": "PO.1.3: Communicate requirements to all third parties who will provide commercial software components to the organization for reuse by the organization’s own so",
+        "examples_chars": 938,
+        "references_chars": 564
+      },
+      {
+        "task_id": "PO.2.1",
+        "sheet_row": 5,
+        "practice": "Implement Roles and Responsibilities (PO.2): Ensure that everyone inside and outside of the organization involved in the SDLC is prepared to perform their SDLC-related roles and responsibilities throughout the SDLC.",
+        "text_chars": 214,
+        "text_head": "PO.2.1: Create new roles and alter responsibilities for existing roles as needed to encompass all parts of the SDLC. Periodically review and maintain the define",
+        "examples_chars": 1025,
+        "references_chars": 262
+      },
+      {
+        "task_id": "PO.2.2",
+        "sheet_row": 6,
+        "practice": "Implement Roles and Responsibilities (PO.2): Ensure that everyone inside and outside of the organization involved in the SDLC is prepared to perform their SDLC-related roles and responsibilities throughout the SDLC.",
+        "text_chars": 216,
+        "text_head": "PO.2.2: Provide role-based training for all personnel with responsibilities that contribute to secure development. Periodically review personnel proficiency and",
+        "examples_chars": 445,
+        "references_chars": 578
+      },
+      {
+        "task_id": "PO.2.3",
+        "sheet_row": 7,
+        "practice": "Implement Roles and Responsibilities (PO.2): Ensure that everyone inside and outside of the organization involved in the SDLC is prepared to perform their SDLC-related roles and responsibilities throughout the SDLC.",
+        "text_chars": 176,
+        "text_head": "PO.2.3: Obtain upper management or authorizing official commitment to secure development, and convey that commitment to all with development-related roles and r",
+        "examples_chars": 833,
+        "references_chars": 121
+      },
+      {
+        "task_id": "PO.3.1",
+        "sheet_row": 8,
+        "practice": "Implement Supporting Toolchains (PO.3): Use automation to reduce human effort and improve the accuracy, reproducibility, usability, and comprehensiveness of security practices throughout the SDLC, as well as provide a way to document and demonstrate the use of these practices. Toolchains and tools may be used at different levels of the organization, such as organization-wide or project-specific, and may address a particular part of the SDLC, like a build pipeline.",
+        "text_chars": 194,
+        "text_head": "PO.3.1: Specify which tools or tool types must or should be included in each toolchain to mitigate identified risks, as well as how the toolchain components are",
+        "examples_chars": 500,
+        "references_chars": 444
+      },
+      {
+        "task_id": "PO.3.2",
+        "sheet_row": 9,
+        "practice": "Implement Supporting Toolchains (PO.3): Use automation to reduce human effort and improve the accuracy, reproducibility, usability, and comprehensiveness of security practices throughout the SDLC, as well as provide a way to document and demonstrate the use of these practices. Toolchains and tools may be used at different levels of the organization, such as organization-wide or project-specific, and may address a particular part of the SDLC, like a build pipeline.",
+        "text_chars": 100,
+        "text_head": "PO.3.2: Follow recommended security practices to deploy, operate, and maintain tools and toolchains.",
+        "examples_chars": 904,
+        "references_chars": 680
+      },
+      {
+        "task_id": "PO.3.3",
+        "sheet_row": 10,
+        "practice": "Implement Supporting Toolchains (PO.3): Use automation to reduce human effort and improve the accuracy, reproducibility, usability, and comprehensiveness of security practices throughout the SDLC, as well as provide a way to document and demonstrate the use of these practices. Toolchains and tools may be used at different levels of the organization, such as organization-wide or project-specific, and may address a particular part of the SDLC, like a build pipeline.",
+        "text_chars": 136,
+        "text_head": "PO.3.3: Configure tools to generate artifacts of their support of secure software development practices as defined by the organization.",
+        "examples_chars": 512,
+        "references_chars": 444
+      },
+      {
+        "task_id": "PO.4.1",
+        "sheet_row": 11,
+        "practice": "Define and Use Criteria for Software Security Checks (PO.4): Help ensure that the software resulting from the SDLC meets the organization’s expectations by defining and using criteria for checking the software’s security during development.",
+        "text_chars": 83,
+        "text_head": "PO.4.1: Define criteria for software security checks and track throughout the SDLC.",
+        "examples_chars": 795,
+        "references_chars": 309
+      },
+      {
+        "task_id": "PO.4.2",
+        "sheet_row": 12,
+        "practice": "Define and Use Criteria for Software Security Checks (PO.4): Help ensure that the software resulting from the SDLC meets the organization’s expectations by defining and using criteria for checking the software’s security during development.",
+        "text_chars": 123,
+        "text_head": "PO.4.2: Implement processes, mechanisms, etc. to gather and safeguard the necessary information in support of the criteria.",
+        "examples_chars": 478,
+        "references_chars": 330
+      },
+      {
+        "task_id": "PO.5.1",
+        "sheet_row": 13,
+        "practice": "Implement and Maintain Secure Environments for Software Development (PO.5): Ensure that all components of the environments for software development are strongly protected from internal and external threats to prevent compromises of the environments or the software being developed or maintained within them. Examples of environments for software development include development, build, test, and distribution environments.",
+        "text_chars": 79,
+        "text_head": "PO.5.1: Separate and protect each environment involved in software development.",
+        "examples_chars": 1722,
+        "references_chars": 603
+      },
+      {
+        "task_id": "PO.5.2",
+        "sheet_row": 14,
+        "practice": "Implement and Maintain Secure Environments for Software Development (PO.5): Ensure that all components of the environments for software development are strongly protected from internal and external threats to prevent compromises of the environments or the software being developed or maintained within them. Examples of environments for software development include development, build, test, and distribution environments.",
+        "text_chars": 191,
+        "text_head": "PO.5.2: Secure and harden development endpoints (i.e., endpoints for software designers, developers, testers, builders, etc.) to perform development-related tas",
+        "examples_chars": 1078,
+        "references_chars": 489
+      },
+      {
+        "task_id": "PS.1.1",
+        "sheet_row": 15,
+        "practice": "Protect All Forms of Code from Unauthorized Access and Tampering (PS.1): Help prevent unauthorized changes to code, both inadvertent and intentional, which could circumvent or negate the intended security characteristics of the software. For code that is not intended to be publicly accessible, this helps prevent theft of the software and may make it more difficult or time-consuming for attackers to find vulnerabilities in the software.",
+        "text_chars": 214,
+        "text_head": "PS.1.1: Store all forms of code – including source code, executable code, and configuration-as-code – based on the principle of least privilege so that only aut",
+        "examples_chars": 753,
+        "references_chars": 515
+      },
+      {
+        "task_id": "PS.2.1",
+        "sheet_row": 16,
+        "practice": "Provide a Mechanism for Verifying Software Release Integrity (PS.2): Help software acquirers ensure that the software they acquire is legitimate and has not been tampered with.",
+        "text_chars": 89,
+        "text_head": "PS.2.1: Make software integrity verification information available to software acquirers.",
+        "examples_chars": 394,
+        "references_chars": 321
+      },
+      {
+        "task_id": "PS.3.1",
+        "sheet_row": 17,
+        "practice": "Archive and Protect Each Software Release (PS.3): Preserve software releases in order to help identify, analyze, and eliminate vulnerabilities discovered in the software after release.",
+        "text_chars": 166,
+        "text_head": "PS.3.1: Securely archive the necessary files and supporting data (e.g., integrity verification information, provenance data) to be retained for each software re",
+        "examples_chars": 393,
+        "references_chars": 413
+      },
+      {
+        "task_id": "PS.3.2",
+        "sheet_row": 18,
+        "practice": "Archive and Protect Each Software Release (PS.3): Preserve software releases in order to help identify, analyze, and eliminate vulnerabilities discovered in the software after release.",
+        "text_chars": 155,
+        "text_head": "PS.3.2: Collect, safeguard, maintain, and share provenance data for all components of each software release (e.g., in a software bill of materials [SBOM]).",
+        "examples_chars": 525,
+        "references_chars": 272
+      },
+      {
+        "task_id": "PW.1.1",
+        "sheet_row": 19,
+        "practice": "Design Software to Meet Security Requirements and Mitigate Security Risks (PW.1): Identify and evaluate the security requirements for the software; determine what security risks the software is likely to face during operation and how the software’s design and architecture should mitigate those risks; and justify any cases where risk-based analysis indicates that security requirements should be relaxed or waived. Addressing security requirements and risks during software design (secure by design) is key for improving software security and also helps improve development efficiency.",
+        "text_chars": 157,
+        "text_head": "PW.1.1: Use forms of risk modeling – such as threat modeling, attack modeling, or attack surface mapping – to help assess the security risk for the software.",
+        "examples_chars": 721,
+        "references_chars": 845
+      },
+      {
+        "task_id": "PW.1.2",
+        "sheet_row": 20,
+        "practice": "Design Software to Meet Security Requirements and Mitigate Security Risks (PW.1): Identify and evaluate the security requirements for the software; determine what security risks the software is likely to face during operation and how the software’s design and architecture should mitigate those risks; and justify any cases where risk-based analysis indicates that security requirements should be relaxed or waived. Addressing security requirements and risks during software design (secure by design) is key for improving software security and also helps improve development efficiency.",
+        "text_chars": 93,
+        "text_head": "PW.1.2: Track and maintain the software’s security requirements, risks, and design decisions.",
+        "examples_chars": 551,
+        "references_chars": 426
+      },
+      {
+        "task_id": "PW.1.3",
+        "sheet_row": 21,
+        "practice": "Design Software to Meet Security Requirements and Mitigate Security Risks (PW.1): Identify and evaluate the security requirements for the software; determine what security risks the software is likely to face during operation and how the software’s design and architecture should mitigate those risks; and justify any cases where risk-based analysis indicates that security requirements should be relaxed or waived. Addressing security requirements and risks during software design (secure by design) is key for improving software security and also helps improve development efficiency.",
+        "text_chars": 341,
+        "text_head": "PW.1.3: Where appropriate, build in support for using standardized security features and services (e.g., enabling software to integrate with existing log manage",
+        "examples_chars": 463,
+        "references_chars": 252
+      },
+      {
+        "task_id": "PW.2.1",
+        "sheet_row": 22,
+        "practice": "Review the Software Design to Verify Compliance with Security Requirements and Risk Information (PW.2): Help ensure that the software will meet the security requirements and satisfactorily address the identified risk information.",
+        "text_chars": 303,
+        "text_head": "PW.2.1: Have 1) a qualified person (or people) who were not involved with the design and/or 2) automated processes instantiated in the toolchain review the soft",
+        "examples_chars": 701,
+        "references_chars": 334
+      },
+      {
+        "task_id": "PW.4.1",
+        "sheet_row": 23,
+        "practice": "Reuse Existing, Well-Secured Software When Feasible Instead of Duplicating Functionality (PW.4): Lower the costs of software development, expedite software development, and decrease the likelihood of introducing additional security vulnerabilities into the software by reusing software modules and services that have already had their security posture checked. This is particularly important for software that implements security functionality, such as cryptographic modules and protocols.",
+        "text_chars": 224,
+        "text_head": "PW.4.1: Acquire and maintain well-secured software components (e.g., software libraries, modules, middleware, frameworks) from commercial, open-source, and othe",
+        "examples_chars": 1386,
+        "references_chars": 421
+      },
+      {
+        "task_id": "PW.4.2",
+        "sheet_row": 24,
+        "practice": "Reuse Existing, Well-Secured Software When Feasible Instead of Duplicating Functionality (PW.4): Lower the costs of software development, expedite software development, and decrease the likelihood of introducing additional security vulnerabilities into the software by reusing software modules and services that have already had their security posture checked. This is particularly important for software that implements security functionality, such as cryptographic modules and protocols.",
+        "text_chars": 207,
+        "text_head": "PW.4.2: Create and maintain well-secured software components in-house following SDLC processes to meet common internal software development needs that cannot be",
+        "examples_chars": 691,
+        "references_chars": 153
+      },
+      {
+        "task_id": "PW.4.4",
+        "sheet_row": 25,
+        "practice": "Reuse Existing, Well-Secured Software When Feasible Instead of Duplicating Functionality (PW.4): Lower the costs of software development, expedite software development, and decrease the likelihood of introducing additional security vulnerabilities into the software by reusing software modules and services that have already had their security posture checked. This is particularly important for software that implements security functionality, such as cryptographic modules and protocols.",
+        "text_chars": 191,
+        "text_head": "PW.4.4: Verify that acquired commercial, open-source, and all other third-party software components comply with the requirements, as defined by the organization",
+        "examples_chars": 858,
+        "references_chars": 823
+      },
+      {
+        "task_id": "PW.5.1",
+        "sheet_row": 26,
+        "practice": "Create Source Code by Adhering to Secure Coding Practices (PW.5): Decrease the number of security vulnerabilities in the software, and reduce costs by minimizing vulnerabilities introduced during source code creation that meet or exceed organization-defined vulnerability severity criteria.",
+        "text_chars": 149,
+        "text_head": "PW.5.1: Follow all secure coding practices that are appropriate to the development languages and environment to meet the organization’s requirements.",
+        "examples_chars": 911,
+        "references_chars": 491
+      },
+      {
+        "task_id": "PW.6.1",
+        "sheet_row": 27,
+        "practice": "Configure the Compilation, Interpreter, and Build Processes to Improve Executable Security (PW.6): Decrease the number of security vulnerabilities in the software and reduce costs by eliminating vulnerabilities before testing occurs.",
+        "text_chars": 102,
+        "text_head": "PW.6.1: Use compiler, interpreter, and build tools that offer features to improve executable security.",
+        "examples_chars": 347,
+        "references_chars": 338
+      },
+      {
+        "task_id": "PW.6.2",
+        "sheet_row": 28,
+        "practice": "Configure the Compilation, Interpreter, and Build Processes to Improve Executable Security (PW.6): Decrease the number of security vulnerabilities in the software and reduce costs by eliminating vulnerabilities before testing occurs.",
+        "text_chars": 172,
+        "text_head": "PW.6.2: Determine which compiler, interpreter, and build tool features should be used and how each should be configured, then implement and use the approved con",
+        "examples_chars": 906,
+        "references_chars": 461
+      },
+      {
+        "task_id": "PW.7.1",
+        "sheet_row": 29,
+        "practice": "Review and/or Analyze Human-Readable Code to Identify Vulnerabilities and Verify Compliance with Security Requirements (PW.7): Help identify vulnerabilities so that they can be corrected before the software is released to prevent exploitation. Using automated methods lowers the effort and resources needed to detect vulnerabilities. Human-readable code includes source code, scripts, and any other form of code that an organization deems human-readable.",
+        "text_chars": 264,
+        "text_head": "PW.7.1: Determine whether code review (a person looks directly at the code to find issues) and/or code analysis (tools are used to find issues in code, either i",
+        "examples_chars": 435,
+        "references_chars": 218
+      },
+      {
+        "task_id": "PW.7.2",
+        "sheet_row": 30,
+        "practice": "Review and/or Analyze Human-Readable Code to Identify Vulnerabilities and Verify Compliance with Security Requirements (PW.7): Help identify vulnerabilities so that they can be corrected before the software is released to prevent exploitation. Using automated methods lowers the effort and resources needed to detect vulnerabilities. Human-readable code includes source code, scripts, and any other form of code that an organization deems human-readable.",
+        "text_chars": 239,
+        "text_head": "PW.7.2: Perform the code review and/or code analysis based on the organization’s secure coding standards, and record and triage all discovered issues and recomm",
+        "examples_chars": 1051,
+        "references_chars": 914
+      },
+      {
+        "task_id": "PW.8.1",
+        "sheet_row": 31,
+        "practice": "Test Executable Code to Identify Vulnerabilities and Verify Compliance with Security Requirements (PW.8): Help identify vulnerabilities so that they can be corrected before the software is released in order to prevent exploitation. Using automated methods lowers the effort and resources needed to detect vulnerabilities and improves traceability and repeatability. Executable code includes binaries, directly executed bytecode and source code, and any other form of code that an organization deems executable.",
+        "text_chars": 201,
+        "text_head": "PW.8.1: Determine whether executable code testing should be performed to find vulnerabilities not identified by previous reviews, analysis, or testing and, if s",
+        "examples_chars": 342,
+        "references_chars": 328
+      },
+      {
+        "task_id": "PW.8.2",
+        "sheet_row": 32,
+        "practice": "Test Executable Code to Identify Vulnerabilities and Verify Compliance with Security Requirements (PW.8): Help identify vulnerabilities so that they can be corrected before the software is released in order to prevent exploitation. Using automated methods lowers the effort and resources needed to detect vulnerabilities and improves traceability and repeatability. Executable code includes binaries, directly executed bytecode and source code, and any other form of code that an organization deems executable.",
+        "text_chars": 236,
+        "text_head": "PW.8.2: Scope the testing, design the tests, perform the testing, and document the results, including recording and triaging all discovered issues and recommend",
+        "examples_chars": 946,
+        "references_chars": 1105
+      },
+      {
+        "task_id": "PW.9.1",
+        "sheet_row": 33,
+        "practice": "Configure Software to Have Secure Settings by Default (PW.9): Help improve the security of the software at the time of installation to reduce the likelihood of the software being deployed with weak security settings, putting it at greater risk of compromise.",
+        "text_chars": 282,
+        "text_head": "PW.9.1: Define a secure baseline by determining how to configure each setting that has an effect on security or a security-related setting so that the default s",
+        "examples_chars": 209,
+        "references_chars": 338
+      },
+      {
+        "task_id": "PW.9.2",
+        "sheet_row": 34,
+        "practice": "Configure Software to Have Secure Settings by Default (PW.9): Help improve the security of the software at the time of installation to reduce the likelihood of the software being deployed with weak security settings, putting it at greater risk of compromise.",
+        "text_chars": 141,
+        "text_head": "PW.9.2: Implement the default settings (or groups of default settings, if applicable), and document each setting for software administrators.",
+        "examples_chars": 532,
+        "references_chars": 455
+      },
+      {
+        "task_id": "RV.1.1",
+        "sheet_row": 35,
+        "practice": "Identify and Confirm Vulnerabilities on an Ongoing Basis (RV.1): Help ensure that vulnerabilities are identified more quickly so that they can be remediated more quickly in accordance with risk, reducing the window of opportunity for attackers.",
+        "text_chars": 211,
+        "text_head": "RV.1.1: Gather information from software acquirers, users, and public sources on potential vulnerabilities in the software and third-party components that the s",
+        "examples_chars": 410,
+        "references_chars": 516
+      },
+      {
+        "task_id": "RV.1.2",
+        "sheet_row": 36,
+        "practice": "Identify and Confirm Vulnerabilities on an Ongoing Basis (RV.1): Help ensure that vulnerabilities are identified more quickly so that they can be remediated more quickly in accordance with risk, reducing the window of opportunity for attackers.",
+        "text_chars": 134,
+        "text_head": "RV.1.2: Review, analyze, and/or test the software’s code to identify or confirm the presence of previously undetected vulnerabilities.",
+        "examples_chars": 172,
+        "references_chars": 307
+      },
+      {
+        "task_id": "RV.1.3",
+        "sheet_row": 37,
+        "practice": "Identify and Confirm Vulnerabilities on an Ongoing Basis (RV.1): Help ensure that vulnerabilities are identified more quickly so that they can be remediated more quickly in accordance with risk, reducing the window of opportunity for attackers.",
+        "text_chars": 166,
+        "text_head": "RV.1.3: Have a policy that addresses vulnerability disclosure and remediation, and implement the roles, responsibilities, and processes needed to support that p",
+        "examples_chars": 714,
+        "references_chars": 431
+      },
+      {
+        "task_id": "RV.2.1",
+        "sheet_row": 38,
+        "practice": "Assess, Prioritize, and Remediate Vulnerabilities (RV.2): Help ensure that vulnerabilities are remediated in accordance with risk to reduce the window of opportunity for attackers.",
+        "text_chars": 126,
+        "text_head": "RV.2.1: Analyze each vulnerability to gather sufficient information about risk to plan its remediation or other risk response.",
+        "examples_chars": 254,
+        "references_chars": 341
+      },
+      {
+        "task_id": "RV.2.2",
+        "sheet_row": 39,
+        "practice": "Assess, Prioritize, and Remediate Vulnerabilities (RV.2): Help ensure that vulnerabilities are remediated in accordance with risk to reduce the window of opportunity for attackers.",
+        "text_chars": 62,
+        "text_head": "RV.2.2: Plan and implement risk responses for vulnerabilities.",
+        "examples_chars": 1139,
+        "references_chars": 429
+      },
+      {
+        "task_id": "RV.3.1",
+        "sheet_row": 40,
+        "practice": "Analyze Vulnerabilities to Identify Their Root Causes (RV.3): Help reduce the frequency of vulnerabilities in the future.",
+        "text_chars": 74,
+        "text_head": "RV.3.1: Analyze identified vulnerabilities to determine their root causes.",
+        "examples_chars": 165,
+        "references_chars": 206
+      },
+      {
+        "task_id": "RV.3.2",
+        "sheet_row": 41,
+        "practice": "Analyze Vulnerabilities to Identify Their Root Causes (RV.3): Help reduce the frequency of vulnerabilities in the future.",
+        "text_chars": 140,
+        "text_head": "RV.3.2: Analyze the root causes over time to identify patterns, such as a particular secure coding practice not being followed consistently.",
+        "examples_chars": 294,
+        "references_chars": 233
+      },
+      {
+        "task_id": "RV.3.3",
+        "sheet_row": 42,
+        "practice": "Analyze Vulnerabilities to Identify Their Root Causes (RV.3): Help reduce the frequency of vulnerabilities in the future.",
+        "text_chars": 163,
+        "text_head": "RV.3.3: Review the software for similar vulnerabilities to eradicate a class of vulnerabilities, and proactively fix them rather than waiting for external repor",
+        "examples_chars": 29,
+        "references_chars": 209
+      },
+      {
+        "task_id": "RV.3.4",
+        "sheet_row": 43,
+        "practice": "Analyze Vulnerabilities to Identify Their Root Causes (RV.3): Help reduce the frequency of vulnerabilities in the future.",
+        "text_chars": 190,
+        "text_head": "RV.3.4: Review the SDLC process, and update it if appropriate to prevent (or reduce the likelihood of) the root cause recurring in updates to the software or in",
+        "examples_chars": 183,
+        "references_chars": 218
+      }
+    ],
+    "sheet_rows": {
+      "SSDF": 43,
+      "Groups": 4,
+      "Practices": 20,
+      "References": 29
+    }
+  },
+  "nist_official_pdf": {
+    "file": "NIST.SP.800-218.pdf",
+    "pages": 36,
+    "metadata": {
+      "/Author": "Murugiah Souppaya; Karen Scarfone; Donna Dodson",
+      "/Category": "",
+      "/Comments": "",
+      "/Company": "Information Technology Laboratory, NIST",
+      "/ContentTypeId": "0x010100F2D77142C4C08940854A18CA5CC800EE",
+      "/CreationDate": "D:20220131143004-05'00'",
+      "/Creator": "Acrobat PDFMaker 21 for Word",
+      "/DOI Value": "NIST.SP.800-218",
+      "/Keywords": "secure software development; Secure Software Development Framework (SSDF); secure software development practices; software acquisition; software development; software development life cycle (SDLC); software security",
+      "/Manager": "",
+      "/ModDate": "D:20220131143443-05'00'",
+      "/PageHeaderPubNum": "800-218",
+      "/Producer": "Adobe PDF Library 21.11.71",
+      "/PublicationDate": "February 2022",
+      "/ShortTitleLine1": "SSDF Version 1.1",
+      "/ShortTitleLine2": " ",
+      "/SourceModified": "",
+      "/Subject": "Few software development life cycle (SDLC) models explicitly address software security in detail, so secure software development practices usually need to be added to each SDLC model to ensure that the software being developed is well-secured. This document recommends the Secure Software Development Framework (SSDF) – a core set of high-level secure software development practices that can be integrated into each SDLC implementation. Following such practices should help software producers reduce the number of vulnerabilities in released software, reduce the potential impact of the exploitation of undetected or unaddressed vulnerabilities, and address the root causes of vulnerabilities to prevent future recurrences. Because the framework provides a common vocabulary for secure software development, software acquirers can also use it to foster communications with suppliers in acquisition processes and other management activities.",
+      "/Title": "Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities"
+    },
+    "text_chars": 107685,
+    "text_words": 14281,
+    "task_ids_found": 47,
+    "sample_task_ids": [
+      "PO.1.1",
+      "PO.1.2",
+      "PO.1.3",
+      "PO.2.1",
+      "PO.2.2",
+      "PO.2.3",
+      "PO.3.1",
+      "PO.3.2",
+      "PO.3.3",
+      "PO.4.1"
+    ],
+    "is_text_pdf": true
+  },
+  "nist_xlsx_vs_pdf": {
+    "checked": 42,
+    "method": "bag-of-words presence in extracted PDF text (PDF line wrapping breaks exact substring matching)",
+    "tasks_with_missing_words": [],
+    "all_present": true
+  },
+  "text_encodings": {
+    "text_files": 333,
+    "non_text_files": 3,
+    "utf8_invalid": [],
+    "utf8_bom": [
+      "OWASP-ASVS-5.0.0-en.md",
+      "SOURCE-README.md"
+    ],
+    "files_with_crlf": 2,
+    "files_with_replacement_char": 0
+  },
+  "samm_yaml": {
+    "available": true,
+    "parsed_files": 302,
+    "parse_errors": [],
+    "by_kind": {
+      "activities": 90,
+      "answer_sets": 24,
+      "business_functions": 5,
+      "maturity_levels": 3,
+      "practice_levels": 45,
+      "questions": 90,
+      "security_practices": 15,
+      "streams": 30
+    },
+    "counts": {
+      "business_functions": 5,
+      "security_practices": 15,
+      "practice_levels": 45,
+      "streams": 30,
+      "maturity_levels": 3,
+      "activities": 90,
+      "questions": 90,
+      "answer_sets": 24
+    },
+    "duplicate_ids": [],
+    "broken_references": [],
+    "activities_per_practice_level": {
+      "a11b78917dec4cfdad983cf6d1d17b61": 2,
+      "41c8e63716c34f1eaf09b8cad70cfbaf": 2,
+      "9d1e469966124c0fa80d1bc2fc223a0a": 2,
+      "3d035b6df77f4ee69577c9b4c9d64891": 2,
+      "1a55b2c4666f4336a3f5c12c5bb4a1e9": 2,
+      "f8b6eebc0662477f9286aa4f6068e364": 2,
+      "a3d4045d5c0c4bd4a875784759539f0c": 2,
+      "e5b6dc4f907c4986b8ba7923303cd665": 2,
+      "21a59897dbeb4d7fa4603a0f24362c2b": 2,
+      "38f3a2f7633c42b98eb160f36a2c0a7b": 2,
+      "e8de5ea176cc455bba89f0e2d1ea1f16": 2,
+      "e3cf1d3c27b74262b9f842f27ca86333": 2,
+      "437d447b3f11427592e938dbde53c7da": 2,
+      "2a29c1f7d6954785b8d42d637a752f94": 2,
+      "61ae1e4268b24d7986805658c89b5e54": 2,
+      "4e54705272fa4f1f9977b1f9011f585d": 2,
+      "561e85a7fb114b1d976acce95d0b41ee": 2,
+      "420074f071fb4ab6b6ee6ef44c4f4f1c": 2,
+      "97a46a074fe849a1af2c2d2d3dd09ba5": 2,
+      "b55c7a41eba747678a65651f5ccacaf2": 2,
+      "5a25ae9bc9134d6387128ea925c81845": 2,
+      "b29ab542cc674901a19cf5f3c0c4be18": 2,
+      "46f16450b23d4c29a5cf19b056c2636e": 2,
+      "02e602c451d548e8a95433a46fe6b9d8": 2,
+      "5015427608de428cba3c324772fb4191": 2,
+      "3e89d1fa6cba4516a3ec446faaab5b84": 2,
+      "fc5eb251c6ee4f3db04eb01b62d380ba": 2,
+      "8cb942eff46d41f38e6edc11849744a6": 2,
+      "354292b7198b48bb8c4909e0d7e29f68": 2,
+      "1cb6e197ca8245eca65b0ecbdd784720": 2,
+      "817dd6acaf85496aa005393e0e6c3e70": 2,
+      "439406325e6645519c149da3e05a7d9d": 2,
+      "6fe1973911bf4e54b018da10a5aa80a1": 2,
+      "d0a99f3db27e48aa9b2d6b58a9040f49": 2,
+      "76f8a2e68065467ba9bd2b5ac625490b": 2,
+      "2a059c7d07c34b9897e49e6295501608": 2,
+      "39bc5d271fae4ea8ba53db7de7b2712c": 2,
+      "67fcd33f84364ef68fb88aba77de1a63": 2,
+      "83ea8aaab3384b41b785107613ee4d86": 2,
+      "df5a0be1889a4b06835193892803dde5": 2,
+      "3e6e9a2b696e48018830b44fa96f98b5": 2,
+      "812abdd0a2b54366a497919f8463911a": 2,
+      "d6cefe3e63d149299fb088010c24778b": 2,
+      "6291462e1894467d807b913ef7da4beb": 2,
+      "eac3184f8e2343b8b29047d023376da5": 2
+    },
+    "questions_per_activity_distribution": {
+      "1": 90
+    },
+    "activities_without_question": [],
+    "practice_structure": {
+      "Secure Architecture": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Security Requirements": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Threat Assessment": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Education and Guidance": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Policy and Compliance": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Strategy and Metrics": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Defect Management": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Secure Build": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Secure Deployment": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Environment Management": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Incident Management": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Operational Management": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Architecture Assessment": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Requirements-driven Testing": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      },
+      "Security Testing": {
+        "streams": 2,
+        "activities_per_stream": [
+          3,
+          3
+        ]
+      }
+    },
+    "top_level_keys": {
+      "business_functions": [
+        "color",
+        "description",
+        "id",
+        "logo",
+        "model",
+        "name",
+        "order",
+        "type"
+      ],
+      "security_practices": [
+        "assignee",
+        "function",
+        "id",
+        "longDescription",
+        "name",
+        "order",
+        "progress",
+        "shortDescription",
+        "shortName",
+        "type"
+      ],
+      "practice_levels": [
+        "id",
+        "maturityLevel",
+        "objective",
+        "practice",
+        "type"
+      ],
+      "streams": [
+        "description",
+        "id",
+        "letter",
+        "name",
+        "order",
+        "practice",
+        "type"
+      ],
+      "activities": [
+        "benefit",
+        "costs",
+        "id",
+        "level",
+        "longDescription",
+        "metrics",
+        "notes",
+        "personnel",
+        "relatedActivities",
+        "results",
+        "shortDescription",
+        "stream",
+        "title",
+        "type"
+      ],
+      "questions": [
+        "activity",
+        "answerSet",
+        "id",
+        "order",
+        "quality",
+        "text",
+        "type"
+      ],
+      "answer_sets": [
+        "id",
+        "type",
+        "values"
+      ]
+    }
+  }
+}
