@@ -5,25 +5,18 @@ import os
 import re
 from pathlib import Path
 
-PROJ = Path(r"D:\AI\AI\dsh-blue\Personal-Software-Engineering-Playbook")
-DOCS = [
-    "README.md",
-    "README-FOR-BEGINNERS.md",
-    "QUICK-START.md",
-    "USER-GUIDE.md",
-    "TECHNICAL-REFERENCE.md",
-    "analysis/00-source-inventory.md",
-    "sources/SOURCE-INVENTORY.md",
-    "deployment/00-architecture-and-plan.md",
-    "docs/DEPLOYMENT.md",
-    "docs/USAGE.md",
-    "docs/WORKFLOW.md",
-    "docs/TEST-REPORT.md",
-    "docs/TEST-REPORT-PLAIN.md",
-    "docs/PLAIN-LANGUAGE-SKILL-USAGE.md",
-    "docs/PLAIN-LANGUAGE-SKILL-TEST-REPORT.md",
-    "docs/KNOWN-LIMITATIONS.md",
-]
+PROJ = Path(__file__).resolve().parent.parent
+
+
+def collect_docs() -> list[Path]:
+    docs: list[Path] = []
+    for p in sorted(PROJ.glob("*.md")):
+        docs.append(p)
+    for folder in ("analysis", "crosswalk", "playbook", "docs", "sources", "deployment", "dsh-approval-guard"):
+        d = PROJ / folder
+        if d.exists():
+            docs.extend(sorted(d.glob("*.md")))
+    return docs
 
 LINK = re.compile(r"\]\(([^)]+)\)")
 
@@ -37,8 +30,8 @@ def strip_code(text: str) -> str:
 def main() -> int:
     missing = []
     total = 0
-    for doc in DOCS:
-        p = PROJ / doc
+    for p in collect_docs():
+        doc = p.relative_to(PROJ).as_posix()
         text = strip_code(p.read_text(encoding="utf-8"))
         for m in LINK.finditer(text):
             target = m.group(1)

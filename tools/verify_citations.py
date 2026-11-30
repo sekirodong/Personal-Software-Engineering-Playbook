@@ -32,7 +32,7 @@ SRC_PACK = (
 
 NIST_TASK_RE = re.compile(r"\b((?:PO|PS|PW|RV)\.\d+\.\d+)\b")
 ASVS_REQ_RE = re.compile(r"\b(V\d+\.\d+\.\d+)\b")
-ASVS_SEC_RE = re.compile(r"\b(V\d+\.\d+)\b(?!\.\d)")
+ASVS_SEC_RE = re.compile(r"\b(V\d+\.[1-9]\d*)\b(?!\.\d)")
 SAMM_STREAM_RE = re.compile(r"\b([GDIVO]-[A-Z]{2}-[AB])\b")
 GOOGLE_PATH_RE = re.compile(r"\b(review/[a-z0-9_/-]+\.md)\b")
 

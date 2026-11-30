@@ -13,13 +13,13 @@
 | 第一阶段 | 资料审计与完整性检查 | ✅ 已完成（2026-11-25） |
 | 第二阶段 | 四份资料独立研究 | ✅ 已完成（2026-11-30，`analysis/01..04*.md`，零伪造条款） |
 | 第三阶段 | 标准交叉对照矩阵 | ✅ 已完成（2026-11-30，`crosswalk/standards-crosswalk.md`） |
-| 第四阶段 | 个人软件工程规范正文 | ⏳ 待完成（M2：`playbook/`） |
+| 第四阶段 | 个人软件工程规范正文 | ✅ 已完成（2026-11-30，`playbook/00-INDEX.md` + 6 章覆盖全部 12 领域） |
 | 第五阶段 | 规范落地字段与规则库 | 🟡 种子规则（30 条）已建立，完整库 v2 与 4 类项目模板待补（M3） |
 | 第六阶段 | 自动化质量门禁与执行前审批 | ✅ 门禁 + P0 加密人工审批与执行前拦截已完成（待补 `gate.artifacts`/`mypy`） |
 | 第七阶段 | AI 编程工作流与 Agent 规则 | ✅ 8 个技能 + 通用全局/项目规则 + DSH/Hook 拦截已落地 |
-| 独立审核 | 对照原始资料复核 | 🟡 条款自动反查脚本已上线（`tools/verify_citations.py`），完整终审待 M4 收口 |
+| 独立审核 | 对照原始资料复核 | 🟡 条款自动反查与全仓库链接校验已上线，完整终审待 M4 收口 |
 
-> M1（第二 + 第三阶段）已完成并通过自动化条款反查与链接校验；接下来按 M2（`playbook/` 规范正文）→ M3（完整规则库 v2 + 4 类项目模板）→ M4（独立终审）逐步收口。
+> M1（第二 + 第三阶段）与 M2（第四阶段 `playbook/` 12 领域正文）均已完成并通过自动化条款反查与链接校验；接下来按 M3（完整规则库 v2 + 4 类项目模板 + 门禁补强）→ M4（独立终审）完成 V1.0 收口。
 
 ## Agent 工程设施
 
@@ -28,6 +28,7 @@
 | [QUICK-START.md](QUICK-START.md) | 一页上手：安装、建项目、开发、检查、提交 |
 | [USER-GUIDE.md](USER-GUIDE.md) | 日常流程：每步何时做、为什么、怎么做 |
 | [TECHNICAL-REFERENCE.md](TECHNICAL-REFERENCE.md) | 原理、工具配置、错误处理、限制 |
+| [playbook/00-INDEX.md](playbook/00-INDEX.md) | 个人软件工程规范正文（6 章覆盖全部 12 工程领域，条文逐条可追溯） |
 | [rules/rules.yaml](rules/rules.yaml) | 30 条种子规则，含标准来源、级别、自动/人工执行方式 |
 | [global-skills/plain-language-explainer/](global-skills/plain-language-explainer/) | 全局沟通技能：先结论、解释术语、举例、区分事实与建议 |
 | [agent-rules/AGENTS.global.md](agent-rules/AGENTS.global.md) | DSH 用户级全局规则（精简） |
